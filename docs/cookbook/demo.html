@@ -1,0 +1,28 @@
+<!doctype html><html lang="en" data-demo><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo · Leggacy</title><link rel="stylesheet" href="family.css">
+<header><a href="./">← Back</a><strong>Leggacy</strong><button id="invite">Reset demo</button></header>
+<main>
+<div class="tools"><h1>The Sunday <em>book</em></h1>
+<p>Fictional family demo · Compare the original with Jo’s version, or add yours. Changes disappear when you reload.</p>
+<div class="row"><button class="blue" id="add">+ Add recipe</button><button id="load">Import family file</button><input type="file" id="file" accept=".json" hidden><button id="backup">Export book</button><button id="print">Print book</button></div>
+
+<label id="copyLabel" hidden>Start from a saved recipe<select id="saved"></select></label>
+<input type="search" id="search" aria-label="Find a family recipe" placeholder="Search by recipe, ingredient or contributor">
+</div>
+<div class="summary" id="summary"></div><p id="status" role="status"></p><div id="cards"></div></main>
+<dialog id="editor"><form id="entry">
+<h2 id="heading">Add a recipe</h2>
+<label>Dish<input required maxlength="100" name="title"></label>
+<label>From<input required maxlength="80" name="author" placeholder="A name or nickname"></label>
+<label>Ingredients and yield<textarea required maxlength="8000" name="ingredients" rows="4"></textarea></label>
+<label>Directions<textarea required maxlength="16000" name="steps" rows="5"></textarea></label>
+<label>Family story or changes<textarea name="story" maxlength="3000" rows="3"></textarea></label>
+<label>Original card · JPEG, PNG or WebP, up to 5 MB<input id="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label>Voice memory · up to 5 MB<input id="clip" type="file" accept="audio/webm,audio/mp4,audio/mpeg,audio/ogg,audio/wav"></label>
+<div class="row"><button id="record" type="button">Record voice</button><span id="timer" role="status"></span></div>
+<audio id="listen" controls hidden></audio>
+<p>Record with permission. Earlier versions keep their own attachments.</p>
+<p role="alert" id="error"></p>
+<div class="row"><button class="blue" id="save">Save recipe</button><button type="button" id="cancel">Cancel</button></div></form></dialog>
+
+<script src="family.js"></script></html>
