@@ -3,13 +3,13 @@
 <header><a href="./">← Back</a><strong>Leggacy</strong><button id="invite">Invite family</button></header>
 <main>
 <div class="tools"><h1>Our family <em>cookbook</em></h1>
-<p>Save a dish, the original handwriting and the voice behind it.</p>
-<div class="row"><button class="blue" id="add">+ Add recipe</button><button id="load">Import family file</button><input type="file" id="file" accept=".json" hidden><button id="backup">Export book</button><button id="print">Print / PDF</button></div>
-<details><summary>How saving and sharing work</summary><p>This family book is separate from your regular cookbook. It stays in this browser on this device. Export a backup before clearing data or switching devices. Send only files you want others to keep: they include all versions, photos and recordings. Files are not encrypted. Imports add separate copies, never replace your originals. There is no live sync.</p></details>
+<p>Saved in this browser. Export a backup before switching devices. <a href="demo.html">Explore a sample book →</a></p>
+<div class="row"><button class="blue" id="add">+ Add recipe</button><button id="load">Import family file</button><input type="file" id="file" accept=".json" hidden><button id="backup">Export book</button><button id="print">Print book</button></div>
+<details><summary>Backups, printing &amp; sharing</summary><p>This family book is separate from your regular cookbook. It stays in this browser on this device. Export a backup before clearing data or switching devices. Send only files you want others to keep: they include all versions, photos and recordings. Files are not encrypted. Imports add separate copies, never replace your originals. There is no live sync. Printing shows the latest version of every recipe. Export a single version to share just the card you’re viewing.</p></details>
 <label id="copyLabel" hidden>Start from a saved recipe<select id="saved"></select></label>
 <input type="search" id="search" aria-label="Find a family recipe" placeholder="Search by recipe, ingredient or contributor">
 </div>
-<p id="status" role="status"></p><div id="cards"></div></main>
+<div class="summary" id="summary"></div><p id="status" role="status"></p><div id="cards"></div></main>
 <dialog id="editor"><form id="entry">
 <h2 id="heading">Add a recipe</h2>
 <label>Dish<input required maxlength="100" name="title"></label>
@@ -24,5 +24,5 @@
 <p>Record with permission. Earlier versions keep their own attachments.</p>
 <p role="alert" id="error"></p>
 <div class="row"><button class="blue" id="save">Save recipe</button><button type="button" id="cancel">Cancel</button></div></form></dialog>
-<dialog id="share"><h2>Invite a contributor</h2><p>Send this message. They can create their own recipe and send you a file to import. Your book stays private.</p><textarea id="message" readonly rows="7"></textarea><div class="row"><button id="copy">Copy invitation</button><button id="done">Done</button></div></dialog>
+<dialog id="share"><h2>Invite a contributor</h2><p>Send this message. They need access to this site. They can create their own recipe and send you a file to import. Your book stays private.</p><textarea id="message" readonly rows="7"></textarea><div class="row"><button id="copy">Copy invitation</button><button id="done">Done</button></div></dialog>
 <script src="family.js"></script></html>
