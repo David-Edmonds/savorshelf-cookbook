@@ -1,0 +1,4 @@
+# Leggacy Android preview
+Separate offline family book, not a migration or a replacement for SavorShelf 0.18. Package com.recipekeeper.ourtable.leggacypreview. No production credentials. Includes 18 optional AI ideas, manual entry, photo and audio file attachments, version history, family JSON exchange and Android print. No cloud storage, live AI, microphone recording, meal planning or legacy catalog. Export before uninstalling: ephemeral debug certificates are different per CI build.
+
+Build on Linux with JDK 17, Android SDK platform 35 and build-tools 35.0.0, zip and ANDROID_HOME: bash build.sh. Only use a disposable debug key. Run a device smoke test on API 26 and 35: add a dish, relaunch, attach media, compare versions, export and reimport a family JSON, print and return with Back. Never distribute as an in-place upgrade. Recover original release project, signing continuity and test migration before a production release.
